@@ -569,19 +569,19 @@ Svakom voditelju ili administratoru na dnu forme prikazani su podaci o poduzeću
 
 Forma za raspored smjena kod uloge voditelja sastoji se od tablice u kojoj su prikazani svi uneseni zapisi smjene. Zapis smjene sastoji se od zaposlenika, datuma rada i smjene koju taj zaposlenik radi tog datuma. Na slici 46. prikazan je zaslon početne forme rasporeda smjena za voditelja. Prikaz voditelju za razliku od prikaza korisniku ima mogućnost filtriranja zapisa smjena i prema datumu i prema zaposleniku te gumb za dodavanje smjene i brisanje zapisa smjene.
 
-![RasporedSmjena - RasporedFormVoditelj](https://github.com/zanzlender/honingion-desktop-app/blob/ca5a1d300803bd982b33b7b05a0226adef4b2c72/Documentation/RasporedSmjena%20-%20RasporedFormVoditelj.PNG)
+![RasporedSmjena - RasporedFormVoditelj](https://github.com/zanzlender/honingion-desktop-app/blob/ca5a1d300803bd982b33b7b05a0226adef4b2c72/Documentation/RasporedSmjena%20-%20RasporedFormVoditelj.png)
 
 *Slika 46. Raspored smjena - prikaz voditelju*
 
 Forma za raspored smjena omogućava korisniku pregled smjena samo i isključivo za sebe, dok voditelj vidi sve zaposlenike svog odjela i njihove smjene. Također, korisnik ima mogućnost ispisa rasporeda u pdf formatu. Korisnik može filtrirati svoj raspored prema datumu, isto kao i voditelj. 
 
-![RasporedSmjena - RasporedFormZaposlenik](https://github.com/zanzlender/honingion-desktop-app/blob/ca5a1d300803bd982b33b7b05a0226adef4b2c72/Documentation/RasporedSmjena%20-%20RasporedFormZaposlenik.PNG)
+![RasporedSmjena - RasporedFormZaposlenik](https://github.com/zanzlender/honingion-desktop-app/blob/ca5a1d300803bd982b33b7b05a0226adef4b2c72/Documentation/RasporedSmjena%20-%20RasporedFormZaposlenik.png)
 
 *Slika 47. Raspored smjena - prikaz korisniku*
 
 Na slici 48. prikazana je forma za dodavanje novog zapisa smjene. Iz padajućeg izbornika odabire se zaposlenik, iz izbornika datuma odabire se datum te se označi smjena na koju se zapis odnosi i klikom na gumb Spremi završava se proces dodavanja novog zapisa smjene. 
 
-![RasporedSmjena - DodajSmjenuForm](https://github.com/zanzlender/honingion-desktop-app/blob/ca5a1d300803bd982b33b7b05a0226adef4b2c72/Documentation/RasporedSmjena%20-%20DodajSmjenuForm.PNG)
+![RasporedSmjena - DodajSmjenuForm](https://github.com/zanzlender/honingion-desktop-app/blob/ca5a1d300803bd982b33b7b05a0226adef4b2c72/Documentation/RasporedSmjena%20-%20DodajSmjenuForm.png)
 
 *Slika 48. Raspored smjena - forma za dodavanje novog zapisa smjene*
 
