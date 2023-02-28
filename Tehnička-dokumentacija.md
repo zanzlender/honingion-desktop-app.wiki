@@ -112,7 +112,7 @@ _Slika 8. Početni zaslon - Odjava_
 
 Jedna „skrivena“ mogućnost jest pomoć, odnosno Help prozor. Ona se otvara klikom na gumb F1, neovisno o zaslonu na kojem se korisnik nalazi. Nakon pritiska F1 u zadanom pregledniku otvara se .html stranica generirana sa linkovima koji vode na izabrani dio tehničke dokumentacije aplikacije. Stranica izgleda kao na slici 9..
 
-![Zaslon – pomoć](https://github.com/zanzlender/honingion-desktop-app/blob/c00f95e0fb1d1af34e753c9fca6ee0fca51f1b71/Documentation/Slika-9.-HelpDesktop.png)
+![Zaslon – pomoć](https://github.com/zanzlender/honingion-desktop-app/blob/main/c00f95e0fb1d1af34e753c9fca6ee0fca51f1b71/Documentation/Slika-9.-HelpDesktop.png)
 
 _Slika 9. Pomoć_
 
