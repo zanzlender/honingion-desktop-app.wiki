@@ -267,13 +267,13 @@ Prva funkcionalnost koja se otvara nakon uspješne prijave korisnika je funkcion
 
 U slučaju prijave voditelja ili administrator prikazuje se izgled forme kao na slici 22. Forma automatski prikazuje korisniku obavijesti za njegovo poduzeće, te osvježen prikaz komentara vezanih za odabranu obavijest. Nakon svakog osvježenja prikaza obavijesti ili komentara, selektirani red tablice se prebacuje na prvi red u tablici.
 
-[![Novosti i obavijesti - početna (voditelj/administrator)](https://github.com/zanzlender/honingion-desktop-app/blob/main/83e1e9c5428d4850211937f5f7755733204b7504/Documentation/Slika-22-NovostiVoditelj-Admin.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/83e1e9c5428d4850211937f5f7755733204b7504/Documentation/Slika-22-NovostiVoditelj-Admin.png)
+[![Novosti i obavijesti - početna (voditelj/administrator)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-22-NovostiVoditelj-Admin.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-22-NovostiVoditelj-Admin.png)
 
 _Slika 22. Novosti – Voditelj/Administrator_
 
 Voditelj ili administrator ima mogućnost kreiranja, uređivanja i brisanja obavijesti, međutim ako voditelj selektira obavijest kojoj on nije autor, mogućnosti uređivanja i brisanja nestaju i prikazuje se samo gumb „KREIRAJ OBAVIJEST“. Taj prikaz možemo vidjeti i na slici 22.5.
 
-![Novosti i obavijesti - početna (voditelj/administrator)-noButtons](https://github.com/zanzlender/honingion-desktop-app/blob/main/83e1e9c5428d4850211937f5f7755733204b7504/Documentation/Slika-22.5-NovostiVoditelj-Admin-noButtons.png)
+![Novosti i obavijesti - početna (voditelj/administrator)-noButtons](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-22.5-NovostiVoditelj-Admin-noButtons.png)
 
 _Slika 22.5. Novosti i obavijesti – Voditelj/Administrator-noButtons_
 
@@ -281,7 +281,7 @@ _Slika 22.5. Novosti i obavijesti – Voditelj/Administrator-noButtons_
 
 U slučaju prijave korisnika uloge zaposlenik, omogućen mu je pregled obavijesti i komentara, ali ne i kreiranje i uređivanje obavijesti. Međutim, korisnik može reagirati na odabranu(selektiranu) obavijest tako da na dnu forme upiše svoj komentar i objavi ga. Korisnik ima pogled u 2 tablice. Tablica s istom obavijesti poduzeća i tablicom komentara odabrane obavijesti. Tablica komentara prikazuje komentare samo odabrane obavijesti ili one prve u listi. Ako obavijest nema komentara prikazuje se prazna tablica kao na slici 22.5.. Na slici 23. vidimo prikaz početne forme zaposlenika.
 
-![Novosti i obavijesti - početna (Korisnik)](https://github.com/zanzlender/honingion-desktop-app/blob/main/e35ddcc43489b9c5f326acae85e275bdf5a29c6c/Documentation/Slika-23.-NovostiKorisnik.png)
+![Novosti i obavijesti - početna (Korisnik)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-23.-NovostiKorisnik.png)
 
 _Slika 23. Novosti i obavijesti - Korisnik_
 
@@ -289,19 +289,19 @@ _Slika 23. Novosti i obavijesti - Korisnik_
 
 Postupak kreiranja nove obavijesti je vrlo jednostavan i intuitivan. Klikom na gumb „KREIRAJ OBAVIJEST“ otvara se nova forma namijenjena kreiranju nove obavijesti koja u sebi sadrži prostor za unos naslova obavijesti i prostor za unos sadržaja obavijesti, prikazano na slici 24..
 
-![Novosti i obavijesti - NovaObavijest](https://github.com/zanzlender/honingion-desktop-app/blob/main/c5cd94c7d9c8d9a5a1c3a83de11dd6d14962e17a/Documentation/Slika-24.-Novosti-NovaObavijest.png)
+![Novosti i obavijesti - NovaObavijest](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-24.-Novosti-NovaObavijest.png)
 
 _Slika 24. Novosti i obavijesti - Nova obavijest_
 
 Forma sadrži i dva gumba, gumb „OBJAVI“ i „ODUSTANI“. Klikom na gumb „ODUSTANI“ zatvara se forma i prekida se postupak objave nove obavijesti, a pritiskom na gumb „OBJAVI“ objavljuje se nova obavijest i poruka obavijesti se šalje na svaki korisnički račun poduzeća obavijesti. Međutim, ako jedan ili oboje prostora za naslov i sadržaj nisu ispunjena, forma obavještava korisnika o ne ispunjenim podacima, slika 24.5..
 
-![Novosti i obavijesti - Nova obavijest-Greska](https://github.com/zanzlender/honingion-desktop-app/blob/main/c5cd94c7d9c8d9a5a1c3a83de11dd6d14962e17a/Documentation/Slika-24.5.-Novosti-NovaObavijest-Greska.png)
+![Novosti i obavijesti - Nova obavijest-Greska](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-24.5.-Novosti-NovaObavijest-Greska.png)
 
 _Slika 24.5. Novosti i obavijesti - Nova obavijest-Greška unosa_
 
 Kod mijenjanja obavijesti prikazuje se forma kao na slici 25. sa jednim gumbom „SPREMI“ i dva prostora za unos sadržaja naslova i sadržaja obavijesti. Klikom na gumb „SPREMI“ forma se vraća na početni zaslon i osvježenim popisom. Obavijest je aktualizirana i osvježena i vrijeme obajve je promijenjeno na vrijeme promjene.
 
-![Novosti i obavijesti - Mijenjanje obavijesti](https://github.com/zanzlender/honingion-desktop-app/blob/main/d561789c0d9165800cf163dea57f288e054b5739/Documentation/Slika-26.-Novosti-MijenjanjeObavijesti.png)
+![Novosti i obavijesti - Mijenjanje obavijesti](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-26.-Novosti-MijenjanjeObavijesti.png)
 
 _Slika 25. Novosti i obavijesti - Mijenjanje obavijesti_
 
@@ -312,13 +312,13 @@ U slučaju brisanja obavijesti sa njom se brišu i komentari te se tablice prika
 Svakoj ulozi, osim superadministratora, dozvoljeno je objavljivati komentare na njemu vidljive obavijesti, ali korisniku je dozvoljeno izbrisati komentar samo ako je autor istog komentara. Ako korisnik selektira komentar kojem nije on autor, gumb „UKLONI KOMENTAR“ prestaje biti vidljiv.
 Korisnik dodaje komentar na način da upiše sadržaj komentara u tomu predviđen prostor. Nakon unosa sadržaja potrebno je kliknuti na gumb „DODAJ KOMENTAR“. Prikaz unosa komentara i raspored oba gumba prikazan je na slici 25..
 
-![Novosti i obavijesti - Komentari](https://github.com/zanzlender/honingion-desktop-app/blob/main/f060a4fcd8c7d45c84011ba1f0f476303870fefc/Documentation/Slika-25.-Novosti-Komentari.png)
+![Novosti i obavijesti - Komentari](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-25.-Novosti-Komentari.png)
 
 _Slika 26. Novosti i obavijesti - Komentari_
 
 Ako korisnik pokuša objaviti komentar bez sadržaja, odnosno prazan komentar forma će ispisati poruku o potrebnom unosu podataka komentara, kao na slici 26.5..
 
-![Novosti i obavijesti - Komentari - Greska](https://github.com/zanzlender/honingion-desktop-app/blob/main/d561789c0d9165800cf163dea57f288e054b5739/Documentation/Slika-25.5.-Novosti-Komentari-Greska.png)
+![Novosti i obavijesti - Komentari - Greska](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-25.5.-Novosti-Komentari-Greska.png)
 
 _Slika 26.5 Novosti i obavijesti - Komentari - Greska_
 
@@ -326,7 +326,7 @@ _Slika 26.5 Novosti i obavijesti - Komentari - Greska_
 
 Na formi se nalaze još dva prostora za prikaz naslova i sadržaja selektirane obavijesti. Oni služe za bolji prikaz detalja pojedine obavijesti. U slučaju osvježavanja prikaza prostor se također osvježava i prikazuje sadržaj selektirane(prve u listi) obavijesti, kao na slici 27..
 
-![Novosti i obavijesti - Prikaz obavijesti](https://github.com/zanzlender/honingion-desktop-app/blob/main/b5fdc8ac39928c6e5bda96a08cb99e97763fa73f/Documentation/Slika-27.-Novosti-PrikazObavijesti.png)
+![Novosti i obavijesti - Prikaz obavijesti](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-27.-Novosti-PrikazObavijesti.png)
 
 _Slika 27. Novosti i obavijesti - Prikaz obavijest_
 
@@ -338,7 +338,7 @@ Funkcionalnost Prodaja je složena funkcionalnost u sklopu koje je omogućeno up
 
 Prilikom otvaranja početne forme za prodaju, prikaže se popis proizvoda u poduzeću i četiri gumba na gornjem dijelu forme kojima se pristupa formama za narudžbe, ponude, radne naloge i poslovne partnere. Gumb za otvaranje forme s poslovnim partnerima vidljiv je i dostupan voditelju smjene i administratoru.
 
-![Prodaja - Početni prikaz](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-28.-Prodaja-PocetniPrikaz.png)
+![Prodaja - Početni prikaz](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-28.-Prodaja-PocetniPrikaz.png)
 
 _Slika 28. Prodaja - Početni prikaz_
 
@@ -348,13 +348,13 @@ Proizvode može pregledavati svatko u poduzeću, dok dodavati i brisati proizvod
 Na slici 29.1 je prikazana forma za dodavanje proizvoda koja je ista kao i forma za izmjenu proizvoda, no u izmjeni proizvoda se automatski popunjavaju podaci o proizvodu te se omogućuje izmjena.
 Klikom na Dodaj proizvod otvara se forma za dodavanje proizvoda gdje je potrebno unijeti sve podatke i kliknuti na gumb Spremi. Ukoliko nisu svi podaci uneseni, aplikacija izbacuje obavijest o nepotpunom unosu.
 
-![Prodaja - Dodavanje proizvoda](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-29.1.-Prodaja-DodajProizvod.png)
+![Prodaja - Dodavanje proizvoda](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-29.1.-Prodaja-DodajProizvod.png)
 
 _Slika 29.1. Prodaja - Dodavanje proizvoda_
 
 Klikom na gumb za izmjenu proizvoda otvara se forma identična onoj za unos proizvoda, no u ovom slučaju podaci su već popunjeni i potrebno ih je samo izmijeniti i kliknuti na gumb Spremi.
 
-![Prodaja - IzmjenaProizvoda](https://github.com/zanzlender/honingion-desktop-app/blob/main/67b03f340ead87b9362ba69fbd27038bc742cf9f/Documentation/Prodaja%20-%20IzmjenaProizvoda.PNG)
+![Prodaja - IzmjenaProizvoda](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Prodaja%20-%20IzmjenaProizvoda.PNG)
 
 _Slika 29.2. Prodaja - Izmjena proizvoda_
 
@@ -362,19 +362,19 @@ _Slika 29.2. Prodaja - Izmjena proizvoda_
 
 Na početnoj formi ProdajaForm nalazi se gumb Narudžbe. Klikom na gumb Narudžbe otvara se forma NarudzbaForm gdje se nalazi popis svih narudžbi u sustavu. Promjenom odabranog retka mijenja se popis proizvoda koji se nalaze na odabranoj narudžbi. Ukoliko je narudžba obrađena, a sustav to prepozna po zapisima ponuda (narudžba se smatra obrađenom ako u sustavu postoji ponuda izrađena prema toj narudžbi), dostupan je samo gumb za unos nove narudžbe. Ukoliko narudžba nije obrađena, klikom na nju pojavljuje se gumb za dodavanje ponude prema toj narudžbi ili za brisanje narudžbe. Brisanje narudžbe je moguće samo na narudžbama koje nisu obrađene. Jednom kada je narudžba obrađena, odnosno kada u sustavu postoji ponuda izrađena prema toj narudžbi, narudžba se više ne može obrisati.
 
-![Prodaja - NarudzbaForm](https://github.com/zanzlender/honingion-desktop-app/blob/main/67b03f340ead87b9362ba69fbd27038bc742cf9f/Documentation/Prodaja%20-%20NarudzbaForm.PNG)
+![Prodaja - NarudzbaForm](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Prodaja%20-%20NarudzbaForm.PNG)
 
 _Slika 30. Prodaja - Narudžbe_
 
 Klikom na gumb Dodaj narudžbu na formi NarudzbaForm otvara se nova forma za unos nove narudžbe.
-![Prodaja - Nova narudžba-](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-30.1.-Prodaja-NovaNarudzba.png)
+![Prodaja - Nova narudžba-](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-30.1.-Prodaja-NovaNarudzba.png)
 
 _Slika 30.1. Prodaja - Nova narudžba_
 
 Na formi se najprije unose kupac i napomena te se klikom na gumb Dodaj proizvode na narudžbu otvara drugi dio forme koji služi za unos proizvoda na narudžbu. Nakon što su uneseni svi podaci o narudžbi, potrebno je kliknuti na gumb Završni narudžbu prilikom čega se provjerava jesu li uneseni proizvodi na narudžbu što je obavezno. Ukoliko proizvodi nisu uneseni na narudžbu, pojavljuje se obavijest o nepotpunom unosu. Klikom na gumb Odustani u bilo kojem trenutku unosa narudžbe, forma za dodavanje narudžbe se zatvara i narudžba se ne sprema u bazu podataka.
 Za unos proizvoda potrebno je odabrati proizvod u padajućem izborniku i upisati količinu. Također, postoji mogućnost brisanja proizvoda s narudžbe.
 
-![Prodaja - Nova narudžba - Dodaj proizvod](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-30.2.-Prodaja-NovaNarudzba-DodajProizvod.png)
+![Prodaja - Nova narudžba - Dodaj proizvod](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-30.2.-Prodaja-NovaNarudzba-DodajProizvod.png)
 
 _Slika 30.2. Prodaja - Nova narudžba - Dodavanje proizvoda_
 
@@ -382,26 +382,26 @@ _Slika 30.2. Prodaja - Nova narudžba - Dodavanje proizvoda_
 
 Na formi ProdajaForm nalazi se gumb za otvaranje forme s ponudama. Forma PonudaForm sadrži popis svih ponuda i popis svih proizvoda na odabranoj ponudi. Klikom na neku drugu ponudu, podaci u tablici s proizvodima se mijenjaju ovisno o ponudi.
 
-![Prodaja - Ponude](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-31.-Prodaja-Ponude.png)
+![Prodaja - Ponude](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-31.-Prodaja-Ponude.png)
 
 _Slika 31. Prodaja - Ponude_
 
 Na formi se nalazi gumb Dodaj ponudu, a klikom na Dodaj ponudu aplikacija izbacuje obavijest o dodavanju ponude prikazana na slici 31.1. Dakle, želimo li dodati novu ponudu, aplikacija nas vodi na formu s narudžbama gdje se odabere jedna od neobrađenih narudžbi i izrađuje se ponuda prema toj narudžbi. Klikom na gumb Izradi ponudu prema narudžbi otvara se forma DodajPonuduForm.
 
-![Prodaja - Ponude - Message](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-31.1.-Prodaja-Ponude-Message.png)
+![Prodaja - Ponude - Message](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-31.1.-Prodaja-Ponude-Message.png)
 
 _Slika 31.1. Prodaja - Ponude - Message_
 
 Ponuda se može izbrisati samo ako prema njoj nije izrađen radni nalog.
 Ako prema ponudi nije izrađen radni nalog, na ponudi je dostupan gumb Dodaj radni nalog prema ponudi i gumb Izbriši ponudu.
 
-![Prodaja - Ponude - SelectionChanged](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-31.2.-Prodaja-Ponude-SelectionChanged.png)
+![Prodaja - Ponude - SelectionChanged](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-31.2.-Prodaja-Ponude-SelectionChanged.png)
 
 _Slika 31.2. Prodaja - Ponude - SelectionChanged_
 
 Klikom na gumb Dodaj ponudu otvara se ranije prikazana obavijest te se otvara NarudzbaForm gdje je potrebno odabrati narudžbu prema kojoj će se izraditi ponuda. Na formi s narudžbama potrebno je kliknuti na gumb Dodaj ponudu prema odabranoj narudžbi kako bi se otvorila forma za dodavanje ponude. Forma za dodavanje ponude nalazi se na slici 31.3 gdje je vidljivo kako se podaci o kupcu i datum narudžbe popunjavaju automatski te se ne mogu mijenjati. Proizvodi se dodaju na ponudu klikom na gumb Dodaj proizvod na ponudu. Otvara se dio forme za unos proizvoda gdje se u padajućem izborniku odabire proizvod, upisuje količina i klikom na gumb Dodaj, zapis se dodaje u tablicu Proizvodi na ponudi. Dodavanje ponude završava klikom na Spremi. Zatvara se forma za dodavanje i forma za narudžbe te se otvara forma s ponudama gdje je vidljiv novi zapis.
 
-![Prodaja - Ponude - DodajRadniNalog](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-31.3.-Prodaja-Ponude-DodajRadniNalog.png)
+![Prodaja - Ponude - DodajRadniNalog](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-31.3.-Prodaja-Ponude-DodajRadniNalog.png)
 
 _Slika 31.3. Prodaja - Ponude - Radni nalog_
 
@@ -409,31 +409,31 @@ _Slika 31.3. Prodaja - Ponude - Radni nalog_
 
 Klikom na gumb Radni nalozi na formi ProdajaForm otvara se forma s radnim nalozima vidljiva na slici 32. Na formi s radnim nalozima prikazana je tablica sa svim radnim nalozima te dvije tablice na dnu forme u kojima su prikazani materijali i sirovine te proizvodi na drugoj tablici. Radni nalog se može izmijeniti i obrisati.
 
-![Prodaja - RadniNalozi](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-32.-Prodaja-Ponude-RadniNalozi.png)
+![Prodaja - RadniNalozi](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-32.-Prodaja-Ponude-RadniNalozi.png)
 
 _Slika 32. Prodaja - Radni nalozi_
 
 Klikom na gumb Dodaj radni nalog aplikacija izbacuje obavijest vidljivu na slici 32.1.
 
-![ObavijestDodajNalog](https://github.com/zanzlender/honingion-desktop-app/blob/main/4ec7562e02ba4883f020244bcb3a5358ad96f174/Documentation/ObavijestDodajNalog.PNG)
+![ObavijestDodajNalog](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/ObavijestDodajNalog.PNG)
 
 _Slika 32.1 Prodaja - Obavijest za dodavanje radnog naloga_
 
 Nakon što je korisnik primio obavijest o kreiranju radnog naloga otvara se forma s ponudama gdje korisnik odabire ponudu prema kojoj izrađuje radni nalog te nakon odabira klikne na gumb Izradi radni nalog te se otvara forma za kreiranje novog radnog naloga vidljiva na slici 32.2. Podaci o id-u i datumu kreiranja naloga se automatski ispunjavaju dok se kupac preuzima iz ponude kao i proizvodi na nalogu. Materijale i sirovine je potrebno unijeti.
 
-![DodajRadniNalog](https://github.com/zanzlender/honingion-desktop-app/blob/main/4ec7562e02ba4883f020244bcb3a5358ad96f174/Documentation/DodajRadniNalog.PNG)
+![DodajRadniNalog](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DodajRadniNalog.PNG)
 
 _Slika 32.2 Prodaja - Dodaj radni nalog_
 
 Klikom na gumb Izmijeni radni nalog otvara se forma za izmjenu radnog naloga gdje su svi podaci već popunjeni i potrebno je samo izmijeniti ono što je potrebno. Klikom na gumb Spremi, sve izmjene se spremaju i forma za izmjenu se zatvara.
 
-![Prodaja - IzmjeniRadniNalozi](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-32.1.-Prodaja-Ponude-IzmjeniRadniNalog.png)
+![Prodaja - IzmjeniRadniNalozi](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-32.1.-Prodaja-Ponude-IzmjeniRadniNalog.png)
 
 _Slika 32.3. Prodaja - Izmijeni radni nalog_
 
 Na formi s radnim nalozima postoji gumb Izvještaj radnog naloga. Klikom na taj gumb, otvara se izvještaj o odabranom radnom nalogu u pdf formatu u nekom pregledniku koji je zadan na korisnikovom računalu. Moguće je i spremiti .pdf izvještaj na računalo.
 
-![Prodaja - Izvjestajradnognaloga](https://github.com/zanzlender/honingion-desktop-app/blob/main/67b03f340ead87b9362ba69fbd27038bc742cf9f/Documentation/Prodaja%20-%20IzvjestajRadnogNaloga.PNG)
+![Prodaja - Izvjestajradnognaloga](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Prodaja%20-%20IzvjestajRadnogNaloga.PNG)
 
 _Slika 32.4. Prodaja - Izvještaj o radnom nalogu u .pdf formatu_
 
@@ -442,13 +442,13 @@ _Slika 32.4. Prodaja - Izvještaj o radnom nalogu u .pdf formatu_
 Na ProdajaForm nalazi se gumb Poslovni partneri. Klikom na taj gumb otvara se forma PoslovniPartneriForm na kojoj se nalazi tablica sa svim poslovnim partnerima. Desno od tablice nalaze se tri gumba. Klikom na gumb Prikaži sve partnere prikazuju se svi poslovni partneri neovisno o vrsti partnera. Klikom na gumb Prikaži kupce prikazuju se samo oni partneri koji imaju status kupca, a klikom na Prikaži dobavljače u tablici se prikazuju samo oni partneri koji su nam dobavljači.
 Klikom na Dodaj partnera otvara se forma za dodavanje poslovnog partnera.
 
-![Prodaja - Poslovni partneri](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-33.-Prodaja-PoslovniPartneri.png)
+![Prodaja - Poslovni partneri](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-33.-Prodaja-PoslovniPartneri.png)
 
 _Slika 33. Prodaja - Poslovni partneri_
 
 Ukoliko se na formi za dodavanje poslovnog partnera ne upišu podaci o nazivu i OIB-u, forma vraća grešku u obliku obavijesti da nisu uneseni svi podaci.
 
-![Prodaja - Dodavanje poslovnih partnera](https://github.com/zanzlender/honingion-desktop-app/blob/main/20e738107b858b3646bb71d82c8db6aa7a636e56/Documentation/Slika-33.1.-Prodaja-DodavanjePoslovnogPartnera.png)
+![Prodaja - Dodavanje poslovnih partnera](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-33.1.-Prodaja-DodavanjePoslovnogPartnera.png)
 
 _Slika 33.1. Prodaja - Dodavanje poslovnih partnera_
 
@@ -518,7 +518,7 @@ _Slika 41. Skladište - unos stavki na skladište_
 
 Gumb menija „STATISTIKA“ omogućen je samo voditeljima i administratorima. Kada korisnik pritisne gumb „STATISTIKA“ otvara mu se početni zaslon forme Statistika. Forma je zamišljena kao alat koji pomaže približiti voditelju podatke o poslovanju poduzeća. Korisnik ima u uvid samo analizu njegovog poduzeća, te su mu informacije o drugom poduzeću zabranjene. Na slici 42. možemo vidjeti izgled početnog prikaza forme Statistika. Isto tako, vidimo dva dijela forme. A dio gdje se nalaze: 2 tablice (jedna za prikaz liste proizvoda, druga za listu zapisa skladišta odabranih datuma), 2 kalendara pomoću kojih biramo datume zapisa skladišta i nekoliko različitih gumba koji na klik ispisuju forme koje sadrže selektirani izvještaj. I B dio koji prikazuje sve analitičke podatke o poslovanju poduzeća, uključujući i grafikon o prodanim proizvodima po mjesecima za tekuću godinu.
 
-![Statistika - početna](https://github.com/zanzlender/honingion-desktop-app/blob/main/2e3d7c607747b131a8ed7a75bd5a106b31b86f4a/Documentation/Slika-42-Statistika-PocetniZaslon.png)
+![Statistika - početna](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-42-Statistika-PocetniZaslon.png)
 
 _Slika 42. Statistika - početni prikaz_
 
@@ -526,21 +526,21 @@ _Slika 42. Statistika - početni prikaz_
 
 Moguće je prikazati 2 vrste izvještaja. Gumbi „LISTA PROIZVODA“ i „LISTA ZAPISA ODABRANIH ZAPISA“ omogućuju prikaz svih elemenata u listi sa svojim pojedinim detaljima. Lista proizvoda se sastoji od naziva, šifre, specifikacije i cijene svih proizvoda poduzeća, dok lista zapisa skladišta sadrži sve zapise koji se nalaze u intervalu odabranih datuma. Na početku pokretanja forme tablica prikazuje zapise na početno postavljenim datumima(14.4.2020. - 15.4.2022.). Nakon promjene bilo kojeg datuma prikaz se osvježi i aktualizira se popis zapisa skladišta. Lista zapisa skladišta sadrži osnovne informacije o svim zapisima, a to su: id, vrsta, naziv, količina i je li zapis izdan(true/false). Na sljedećim slikama 43.1. i 43.2. prikazani su navedeni izvještaji. Klikom na gumb za prikaz izvještaja prvo se prikazuje forma sa prikazom izvještaja, te svaka forma sadrži i gumb „SAVE PDF“ koji klikom otvara izvještaj u pdf formatu zadanog preglednika korisnika. Na slici je s lijeve strane prikazana forma, a s desne strane izvještaj u pdf obliku nakon klika gumba „SAVE PDF“.
 
-![Statistika - izvještaji listi proizvoda](https://github.com/zanzlender/honingion-desktop-app/blob/main/2e3d7c607747b131a8ed7a75bd5a106b31b86f4a/Documentation/Slika-43.1-Statistika-Izvje%C5%A1tajiListiProizvoda.png)
+![Statistika - izvještaji listi proizvoda](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-43.1-Statistika-Izvje%C5%A1tajiListiProizvoda.png)
 
 _Slika 43.1. Statistika - izvještaji listi proizvoda_
 
-![Statistika - izvještaj listi zapisa](https://github.com/zanzlender/honingion-desktop-app/blob/main/2e3d7c607747b131a8ed7a75bd5a106b31b86f4a/Documentation/Slika-43.2-Statistika-Izvje%C5%A1tajiListiZapisa.png)
+![Statistika - izvještaj listi zapisa](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-43.2-Statistika-Izvje%C5%A1tajiListiZapisa.png)
 
 _Slika 43.2. Statistika - izvještaji listi zapisa_
 
 Gumbi „IZVJEŠTAJ ODABRANOG PROIZVODA“ i „IZVJEŠTAJ ODABRANOG ZAPISA“ nude uvid u izvještaj selektiranog proizvoda ili zapisa unutar tablice prikaza(Data Grid View). Kod izvještaja odabranog proizvoda korisnik odabire proizvod, te mu izvještaj prikazuje osnovne podatke o odabranom proizvodu i listu svih zapisa skladišta sa odabranim proizvodom. Tablice u izvještajima dolaze sa dodatnim informacijama na dnu, kao na primjer u izvještaju odabranog proizvoda prikazana je ukupna cijena zapisa skladišta, ukupna količina izdanih i ukupna količina neizdanih proizvoda. Formu i izvještaj odabranog proizvoda prikazan je na slici 44.1.. Kod izvještaja odabranog zapisa prikazuju se generalne informacije o zapisu, te svi podaci o materijalu ili proizvodu na zapisu skladišta. Izvještaj prikazuje količinu i cijenu na zapisu te prema tome prikazuje i ukupnu cijenu materijala ili proizvoda na zapisu skladišta kao prikazano na slici 44.2.. Na svakoj slici forma izvještaja nalazi se na lijevoj, a izvještaj u pdf formatu na desnoj strani slike.
 
-![Statistika - izvještaj odabranog proizvoda](https://github.com/zanzlender/honingion-desktop-app/blob/main/2e3d7c607747b131a8ed7a75bd5a106b31b86f4a/Documentation/Slika-44.1.-Statistika-Izvje%C5%A1tajOdabranogProizvoda.png)
+![Statistika - izvještaj odabranog proizvoda](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-44.1.-Statistika-Izvje%C5%A1tajOdabranogProizvoda.png)
 
 _Slika 44.1. Statistika - izvještaj odabranog proizvoda_
 
-![Statistika - izvještaj odabranog zapisa skladista](https://github.com/zanzlender/honingion-desktop-app/blob/main/2e3d7c607747b131a8ed7a75bd5a106b31b86f4a/Documentation/Slika-44.2.-Statistika-Izvje%C5%A1tajOdabranogZapisa.png)
+![Statistika - izvještaj odabranog zapisa skladista](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-44.2.-Statistika-Izvje%C5%A1tajOdabranogZapisa.png)
 
 _Slika 44.2. Statistika - izvještaj odabranog zapisa_
 
@@ -548,25 +548,25 @@ _Slika 44.2. Statistika - izvještaj odabranog zapisa_
 
 Svakom voditelju ili administratoru na dnu forme prikazani su podaci o poduzeću. Sa desne strane vidimo različite parametre poslovanja i proizvodnje. Podaci sadrže broj završenih i nezavršenih radnih naloga, postotak završenih naloga, količine naručenih proizvoda, proizvoda u proizvodnji i izdanih proizvoda, te postotak brzine proizvodnje(omjer proizvedenih i naručenih proizvoda). S lijeve strane forme prikazan je graf prodanih, odnosno u našem slučaju izdanih proizvoda za tekuću godinu. Svaki stupac obilježava jedan mjesec u godini. Cijeli prikaz forme prikazan je na slici 45..
 
-![Statistika - podaci o poduzeću](https://github.com/zanzlender/honingion-desktop-app/blob/main/ad18894659556d65a4b61e361ac220d87471c993/Documentation/Slika-45.-Statistika-PrikazPodatakaPoduzeca.png)
+![Statistika - podaci o poduzeću](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slika-45.-Statistika-PrikazPodatakaPoduzeca.png)
 _Slika 45. Statistika - podaci o poduzeću_
 
 # 11. Raspored smjena
 
 Forma za raspored smjena kod uloge voditelja sastoji se od tablice u kojoj su prikazani svi uneseni zapisi smjene. Zapis smjene sastoji se od zaposlenika, datuma rada i smjene koju taj zaposlenik radi tog datuma. Na slici 46. prikazan je zaslon početne forme rasporeda smjena za voditelja. Prikaz voditelju za razliku od prikaza korisniku ima mogućnost filtriranja zapisa smjena i prema datumu i prema zaposleniku te gumb za dodavanje smjene i brisanje zapisa smjene.
 
-![RasporedSmjena - RasporedFormVoditelj](https://github.com/zanzlender/honingion-desktop-app/blob/main/ca5a1d300803bd982b33b7b05a0226adef4b2c72/Documentation/RasporedSmjena%20-%20RasporedFormVoditelj.PNG)
+![RasporedSmjena - RasporedFormVoditelj](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/RasporedSmjena%20-%20RasporedFormVoditelj.PNG)
 
 _Slika 46. Raspored smjena - prikaz voditelju_
 
 Forma za raspored smjena omogućava korisniku pregled smjena samo i isključivo za sebe, dok voditelj vidi sve zaposlenike svog odjela i njihove smjene. Također, korisnik ima mogućnost ispisa rasporeda u pdf formatu. Korisnik može filtrirati svoj raspored prema datumu, isto kao i voditelj.
 
-![RasporedSmjena - RasporedFormZaposlenik](https://github.com/zanzlender/honingion-desktop-app/blob/main/ca5a1d300803bd982b33b7b05a0226adef4b2c72/Documentation/RasporedSmjena%20-%20RasporedFormZaposlenik.PNG)
+![RasporedSmjena - RasporedFormZaposlenik](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/RasporedSmjena%20-%20RasporedFormZaposlenik.PNG)
 
 _Slika 47. Raspored smjena - prikaz korisniku_
 
 Na slici 48. prikazana je forma za dodavanje novog zapisa smjene. Iz padajućeg izbornika odabire se zaposlenik, iz izbornika datuma odabire se datum te se označi smjena na koju se zapis odnosi i klikom na gumb Spremi završava se proces dodavanja novog zapisa smjene.
 
-![RasporedSmjena - DodajSmjenuForm](https://github.com/zanzlender/honingion-desktop-app/blob/main/ca5a1d300803bd982b33b7b05a0226adef4b2c72/Documentation/RasporedSmjena%20-%20DodajSmjenuForm.PNG)
+![RasporedSmjena - DodajSmjenuForm](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/RasporedSmjena%20-%20DodajSmjenuForm.PNG)
 
 _Slika 48. Raspored smjena - forma za dodavanje novog zapisa smjene_
