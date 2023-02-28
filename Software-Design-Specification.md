@@ -141,7 +141,7 @@ Grafička sučelja podijeljenja su prema komponentama, svaka naredna komponenta 
 ### 2.2. Arhitektura sustava
 <br>
 
-[![Arhitektura sustava Honingion](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Arhitektura.png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Arhitektura.png)
+[![Arhitektura sustava Honingion](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Arhitektura.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Arhitektura.png)
 
 *Slika 1. Arhitektura sustava Honingion*
 <br>
@@ -155,7 +155,7 @@ Kako bismo mogli kreirati bazu podataka, bilo je potrebno prvo analizirati sve f
 Iz navedenog opisa sustava izrađen je sljedeći ERA model:
 <br>
 
-[![ERA model](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/ERA.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/ERA.jpg)
+[![ERA model](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/ERA.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/ERA.jpg)
 
 *Slika 2. ERA model*
 
@@ -168,10 +168,10 @@ U ovome poglavlju biti će detaljno pojašnjeni svi funkcionalni i nefunkcionaln
 Sučelje za prijavu prvo se pojavljuje nakon pokretanja aplikacije, neovisno o ulozi korisnika. Korisnik tada unosi e-mail adresu i lozinku u odgovarajuće tekstualne okvire i mora kliknuti na gumb **Prijavi se** kako bi se mogao prijaviti u sustav. Nakon pritiska na gumb obavlja se provjera u bazi podataka. U slučaju da su podaci ispravni provjerava se uloga korisnika te mu se sukladno ulozi otvara odgovarajuće sučelje. U suprotnom, ispisuje se poruka *Uneseni podaci nisu ispravni* i zahtjeva se ponovni unos.
 <br/>
 
-Iz navedenog opisa i ERA dijagrama na [Slici 2. iz poglavlja *3. Baza podataka*](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/wiki/Software-Design-Specification#3-Baza-podataka) kreirali smo programsko rješenje dijagram klasa potrebnih za funkcionalnost prijave u sustav, prikazano na slici 3.
+Iz navedenog opisa i ERA dijagrama na [Slici 2. iz poglavlja *3. Baza podataka*](https://github.com/zanzlender/honingion-desktop-app/wiki/Software-Design-Specification#3-Baza-podataka) kreirali smo programsko rješenje dijagram klasa potrebnih za funkcionalnost prijave u sustav, prikazano na slici 3.
 <br/>
 
-[![Dijagram klasa - prijava](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Prijavljivanje%20-%20Dijagram%20klasa.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Prijavljivanje%20-%20Dijagram%20klasa.jpg)
+[![Dijagram klasa - prijava](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Prijavljivanje%20-%20Dijagram%20klasa.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Prijavljivanje%20-%20Dijagram%20klasa.jpg)
 
 *Slika 3. Dijagram klasa – prijava*
 
@@ -193,7 +193,7 @@ Iz navedenog opisa i ERA dijagrama na [Slici 2. iz poglavlja *3. Baza podataka*]
 Na sljedećoj slici možete vidjeti dijagram slijeda za navedeni scenarij, koji opisuje kako se process prijave odvija unutar sustava. Vidljivo je kako se vrši komunikacija među elementima sustava. Konkretno su to **forma za prijavu**, gdje korisnik unosi svoje podatke, **biblioteka Autentifikacija.dll**, koja validira unos korisnika na strani servera, **baza podataka** i **početna forma**.
 
 
-[![Dijagram slijeda - prijava](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Prijavljivanje%20-%20Dijagram%20slijeda.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Prijavljivanje%20-%20Dijagram%20slijeda.jpg)
+[![Dijagram slijeda - prijava](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Prijavljivanje%20-%20Dijagram%20slijeda.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Prijavljivanje%20-%20Dijagram%20slijeda.jpg)
 
 *Slika 4. Dijagram slijeda – prijava*
 
@@ -202,7 +202,7 @@ Na sljedećoj slici možete vidjeti dijagram slijeda za navedeni scenarij, koji 
 Veliku ulogu u cjelokupnom procesu prijave ima biblioteka **Autentifikacija.dll**. Iz prethodnih dijagrama i opisa možemo zaključiti kako prilikom klika korisnika na gumb Prijavi se, sustav uspostavlja vezu sa bazom podataka preko biblioteke kako bi mogao validirati unos. Uspješnošću validacije provjerava se uloga Korisnika te ovisno o istoj, sustav pokreće odgovarajući početni zaslon. Logiku spomenute implementacije možete vidjeti na dijagramu aktivnosti na slici 5. 
 
 
-[![Dijagram aktivnosti - prijava](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Prijavljivanje%20-%20Dijagram%20aktivnosti.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Prijavljivanje%20-%20Dijagram%20aktivnosti.jpg)
+[![Dijagram aktivnosti - prijava](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Prijavljivanje%20-%20Dijagram%20aktivnosti.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Prijavljivanje%20-%20Dijagram%20aktivnosti.jpg)
 
 *Slika 5. Dijagram aktivnosti - prijava*
 
@@ -211,7 +211,7 @@ Veliku ulogu u cjelokupnom procesu prijave ima biblioteka **Autentifikacija.dll*
 ##### Tok podataka
 U procesu prijave koriste se tablice *Korisnici* i *Korisnicki_racuni* kako bi se provjerilo da li korisnik sa unešenom Email adresom uopće postoji te da li se unešena lozinka podudara sa onom u bazi podataka. Ipak kako bismo znali koji je korisnik zapravo prijavljen radi ispravnosti i povezanosti sa drugim formama, potrebno je proslijediti samog korisnika i njegovu ulogu. Kako bismo dopunili object Korisnika sa svim potrebnim podacima koje sadrži, trebamo još koristiti tablice *Vrste_korisnika*, *Gradovi*, *Poduzeca*, *Odjel*. Ispravnost podataka je najbitnija u ovom procesu jer u suprotnom slučaju korisnik uopće ne može krenuti koristiti aplikaciju. Logika toka podataka u ovom procesu opisana je dijagramom toka podataka na slici 6.
 
-[![Dijagram toka podataka - prijava](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Dijagram%20tokova%20podataka%20-%20prijava.png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Dijagram%20tokova%20podataka%20-%20prijava.png)
+[![Dijagram toka podataka - prijava](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Dijagram%20tokova%20podataka%20-%20prijava.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Dijagram%20tokova%20podataka%20-%20prijava.png)
 
 *Slika 6. Dijagram toka podataka – prijava*
 
@@ -222,7 +222,7 @@ U procesu prijave koriste se tablice *Korisnici* i *Korisnicki_racuni* kako bi s
 Funkcija administriranja korisnika namijenjena je korisnicima sa ulogom administratora ili superadministratora. Omogućuje pregledavanje, dodavanje, ažuriranje i brisanje korisnika iz baze podataka. Razlika u spomenutim ulogama jest da superadministrator ima pregled nad svim korisnicima svih poduzeća i može proizvoljno mijenjati sve, dok administrator to isto može samo za poduzeće kojem je dodijeljen. Dodatno, sam administrator ima mogućnost upravljanja svim funkcionalnostima poduzeća. U mogućnosti je dodavati, uređivati i brisati sve obavijesti unutar poduzeća, također ima pregled nad svim zahtjevima za godišnje odmore te iste može odobravati, odnosno odbijati. Pomoću popisa svih odjela unutar poduzeća, administrator ima jednostavan pregled nad poduzećem te iste može proizvoljno mijenjati, dodavati ili brisati. Specifično za administratora jest funkcija statistike, analizom podataka u bazi stvara se pregledan i koristan grafički prikaz koji upravnom tijelu poduzeća omogućava bolje upravljanje i otvara mogućnost pronalaska prostora za poboljšanje poslovanja. Odjeli prodaje i skladišta imaju vlastite funkcionalnosti koje im mogu olakšati rad, administrator ima pregled nad svima. Jedna funkcionalnost koja je srodna administratoru i superadministratoru jest upravljanje ulogama. Ovaj funkcionalnost malo je solženija zato što koristi sve ostale funkcionalnosti aplikacije, stoga će i programska logika biti nešto složenija. Za lakše razumijevanje samih funkcionalnosti razmotrite dijagram slučajeva korištenja na slici 7.
 
 
-[![Dijagram slučaja korištenja - Administriranje korisnika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20Use%20case.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20Use%20case.jpg)
+[![Dijagram slučaja korištenja - Administriranje korisnika](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20Use%20case.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20Use%20case.jpg)
 
 *Slika 7. Dijagram slučajeva korištenja – administriranje*
 
@@ -231,7 +231,7 @@ Funkcija administriranja korisnika namijenjena je korisnicima sa ulogom administ
 Iz navedenog opisa i ERA dijagrama na Slici 2. iz poglavlja *3. Baza podataka* kreirali smo programsko rješenje dijagrame klasa potrebnih za funkcionalnost administriranja koji je prikazan na slici 8.
 
 
-[![Dijagram klasa - administriranje korisnika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20Class%20diagram.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20Class%20diagram.jpg)
+[![Dijagram klasa - administriranje korisnika](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20Class%20diagram.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20Class%20diagram.jpg)
 
 *Slika 8. Dijagram klasa – administriranje*
 
@@ -283,7 +283,7 @@ Iz navedenog opisa i ERA dijagrama na Slici 2. iz poglavlja *3. Baza podataka* k
 U ovome procesu postoji mnogo slučajeva, kao što je prethodno opisano. Kako bi se jednostavnije mogli snaći u nastavku su prikazani dijagrami aktivnosti, koji prikazuju programsku logiku kojom će ova funkcionalnost biti ostvarena. Dodavanje korisnika kao što je opisano u *Scenariju dodavanja korisnika* vrši se unutar sučelja za dodavanje zaposlenika.
 
 
-[![Dijagram aktivnosti - dodavanje korisnika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20dodavanje%20korisnika%20-%20Dijagram%20aktivnosti.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20dodavanje%20korisnika%20-%20Dijagram%20aktivnosti.jpg)
+[![Dijagram aktivnosti - dodavanje korisnika](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20dodavanje%20korisnika%20-%20Dijagram%20aktivnosti.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20dodavanje%20korisnika%20-%20Dijagram%20aktivnosti.jpg)
 
 *Slika 9. Dijagram aktivnosti - dodavanje korisnika*
 
@@ -292,7 +292,7 @@ U ovome procesu postoji mnogo slučajeva, kao što je prethodno opisano. Kako bi
 
 U odnosu na dodavanje zaposlenika, izmjena je veoma slična. Jedina razlika jest da korisnik mora odabrati zaposlenika iz tablice kojeg želi izmijeniti. Forma koja se otvara identična je onoj za dodavanje, sa razlikom da se u ovom scenariju popunjavaju tekstualni okviri sa podacima odabranog zaposlenika.  
 
-[![Dijagram aktivnosti - izmjena korisnika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20izmjena%20zaposlenika%20-%20Dijagram%20aktivnosti.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20izmjena%20zaposlenika%20-%20Dijagram%20aktivnosti.jpg)
+[![Dijagram aktivnosti - izmjena korisnika](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20izmjena%20zaposlenika%20-%20Dijagram%20aktivnosti.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20izmjena%20zaposlenika%20-%20Dijagram%20aktivnosti.jpg)
 
 *Slika 10. Dijagram aktivnosti - izmjena korisnika*
 
@@ -301,7 +301,7 @@ U odnosu na dodavanje zaposlenika, izmjena je veoma slična. Jedina razlika jest
 
 Brisanje zaposlenika je jednostavniji od prethodna dva scenarija iz razloga što validacija nije potrebna. Dohvaća se odabrani zaposlenik iz tablice te se isti briše nakon potvrde od strane korisnika.
 
-[![Dijagram aktivnosti - brisanje korisnika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20Brisanje%20korisnika%20-%20Dijagram%20aktivnosti.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20Brisanje%20korisnika%20-%20Dijagram%20aktivnosti.jpg)
+[![Dijagram aktivnosti - brisanje korisnika](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20Brisanje%20korisnika%20-%20Dijagram%20aktivnosti.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20Brisanje%20korisnika%20-%20Dijagram%20aktivnosti.jpg)
 
 *Slika 11. Dijagram aktivnosti - brisanje korisnika*
 
@@ -311,7 +311,7 @@ Brisanje zaposlenika je jednostavniji od prethodna dva scenarija iz razloga što
 Kako bi se korisnik uspješno mogao unijeti u bazu podataka, potrebne su tablice *Korisnik*, *Vrsta_korisnika*, *Odjeli*, *Gradovi* i *Poduzeca*. Podaci iz sviju tih tablica su nam potrebni kako bi mogli ispuniti sve podatke u entitetu Korisnika. Podaci se u sustavu šalju sa sučelja za dodavavnje korisnika u bazu podatak gdje se izvršava upit. Ipak, prije toga potrebno je provjeriti ispravnost unesenih podataka. Kako bi se osiguralo da nema dvostrukih zapisa u bazi podataka, provjeravaju se nužno jedinstveni atributi, OIB i e-mail adresa. Baza podataka vraća povratnu informaciju o (ne)postojanju zapisa. U slučaju postojanja sustav ispisuje grešku, dok se u suprotnom generira nova lozinka za korisnika te se korisnik upisuje u bazu. Pregledniji prikaz toka podataka daje dijagram toka podatak na slici 12.
 
 
-[![Dijagram toka podataka - dodavanje zaposlenika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20Dijagram%20toka%20podataka%20(dodavanje%20zaposlenika).png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Administriranje%20-%20Dijagram%20toka%20podataka%20(dodavanje%20zaposlenika).png)
+[![Dijagram toka podataka - dodavanje zaposlenika](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20Dijagram%20toka%20podataka%20(dodavanje%20zaposlenika).png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Administriranje%20-%20Dijagram%20toka%20podataka%20(dodavanje%20zaposlenika).png)
 
 *Slika 12. Dijagram toka podataka – administriranje*
 
@@ -324,7 +324,7 @@ Funkcionalnost upravljanja ulogama namijenjena je za korištenje od strane super
 
 Iz navedenog opisa i ERA dijagrama na Slici 2. iz poglavlja *3. Baza podataka* kreirali smo programsko rješenje dijagram klasa potrebnih za funkcionalnost upravljanja ulogama, prikazano na slici 13.
 
-[![Dijagram klasa - upravljanje ulogama](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Upravljanje%20ulogama%20-%20Class.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Upravljanje%20ulogama%20-%20Class.jpg)
+[![Dijagram klasa - upravljanje ulogama](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Upravljanje%20ulogama%20-%20Class.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Upravljanje%20ulogama%20-%20Class.jpg)
 
 *Slika 13. Dijagram klasa – upravljanje ulogama*
 
@@ -346,19 +346,19 @@ Iz navedenog opisa i ERA dijagrama na Slici 2. iz poglavlja *3. Baza podataka* k
 
 <br/>
 
-Upravljanje ulogama zapravo se svodi na dvije glavne aktivnosti: *Dodavanje poduzeća* i *Dodavanje novog administratora*. Kako bi uopće mogao dodati novo poduzeće, superadministrator mora otvoriti sučelje za pregled svih poduzeća. Klikom na gumb za dodavanje poduzeća otvara se sučelje za dodavanje. Nakon upisa podataka i klikom na gumb **Dodaj poduzeće** vrši se upit na bazu gdje se provjerava postojanje poduzeća, ako ne postoji upisuje se novo kreirano poduzeće. Nakon uspješnog kreiranja, automatski se otvara forma za dodavanje zaposlenika. Dodavanje zaposlenika slijedi jednaku logiku kao što je objašnjeno u poglavlju [4.1.2. Administracija korisnika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/wiki/Software-Design-Specification#412-administracija-korisnika-zan-zlender). Kako bi lakše razumjeli slijednu logiku programskog rješenje, razmotrite dijagram slijeda na slici 14.
+Upravljanje ulogama zapravo se svodi na dvije glavne aktivnosti: *Dodavanje poduzeća* i *Dodavanje novog administratora*. Kako bi uopće mogao dodati novo poduzeće, superadministrator mora otvoriti sučelje za pregled svih poduzeća. Klikom na gumb za dodavanje poduzeća otvara se sučelje za dodavanje. Nakon upisa podataka i klikom na gumb **Dodaj poduzeće** vrši se upit na bazu gdje se provjerava postojanje poduzeća, ako ne postoji upisuje se novo kreirano poduzeće. Nakon uspješnog kreiranja, automatski se otvara forma za dodavanje zaposlenika. Dodavanje zaposlenika slijedi jednaku logiku kao što je objašnjeno u poglavlju [4.1.2. Administracija korisnika](https://github.com/zanzlender/honingion-desktop-app/wiki/Software-Design-Specification#412-administracija-korisnika-zan-zlender). Kako bi lakše razumjeli slijednu logiku programskog rješenje, razmotrite dijagram slijeda na slici 14.
 
 
-[![Dijagram slijeda - upravljanje ulogama](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Upravljanje%20ulogama%20-%20Dijagram%20slijeda.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Upravljanje%20ulogama%20-%20Dijagram%20slijeda.jpg)
+[![Dijagram slijeda - upravljanje ulogama](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Upravljanje%20ulogama%20-%20Dijagram%20slijeda.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Upravljanje%20ulogama%20-%20Dijagram%20slijeda.jpg)
 
 
 *Slika 14. Dijagram slijeda – upravljanje ulogama*
 
 <br/>
 
-Kao što spomenuli proces upravljanja ulogama sastoji se od dva podprocesa, *dodavanje poduzeća* i *dodavanje administratora*, koji se vrše na dva različita sučelja, *SvaPoduzecaForm* i *DodajNovoPoduzeceForm*. Unutar istih vrše se dvije validacije, validacija ispravnosti OIB-a vrši se na strani klijenta, dok se provjera postojanja OIB-a vrši na strani servera. Prva validacija je uvjet za drugu, zato što je onemogućeno dodavanje poduzeća ako OIB nije ispravno unesen. Jednako tako, ako OIB već postoji, od korisnika se traži da unese jedinstveni OIB. U slučaju da su obje validacije zadovoljeno izvršava se unos novog poduzeća u bazu podataka. Detaljni pregledni prikaz navedenog slučaju možemo promatrati na slici 15, dijagrama aktivnosti. Programsko rješenje dodavanja korisnika jednako  je u slučaju korištenja od strane administrator i superadministratora, izuzev činjenice da superadministrator možemo birati za koje poduzeće želi dodati, dok administrator može samo za ono poduzeće kojem pripada. Slijedno tome aktivnost *Dodaj zaposlenika u bazu* identična je onoj opisanoj u [4.1.2. Administracija korisnika]( https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/wiki/Software-Design-Specification#412-Administracija-korisnika-zan-zlender).  
+Kao što spomenuli proces upravljanja ulogama sastoji se od dva podprocesa, *dodavanje poduzeća* i *dodavanje administratora*, koji se vrše na dva različita sučelja, *SvaPoduzecaForm* i *DodajNovoPoduzeceForm*. Unutar istih vrše se dvije validacije, validacija ispravnosti OIB-a vrši se na strani klijenta, dok se provjera postojanja OIB-a vrši na strani servera. Prva validacija je uvjet za drugu, zato što je onemogućeno dodavanje poduzeća ako OIB nije ispravno unesen. Jednako tako, ako OIB već postoji, od korisnika se traži da unese jedinstveni OIB. U slučaju da su obje validacije zadovoljeno izvršava se unos novog poduzeća u bazu podataka. Detaljni pregledni prikaz navedenog slučaju možemo promatrati na slici 15, dijagrama aktivnosti. Programsko rješenje dodavanja korisnika jednako  je u slučaju korištenja od strane administrator i superadministratora, izuzev činjenice da superadministrator možemo birati za koje poduzeće želi dodati, dok administrator može samo za ono poduzeće kojem pripada. Slijedno tome aktivnost *Dodaj zaposlenika u bazu* identična je onoj opisanoj u [4.1.2. Administracija korisnika]( https://github.com/zanzlender/honingion-desktop-app/wiki/Software-Design-Specification#412-Administracija-korisnika-zan-zlender).  
 
-[![Dijagram aktivnosti - upravljanje ulogama](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Upravljanje%20ulogama%20-%20Activity%20diagram.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Upravljanje%20ulogama%20-%20Activity%20diagram.jpg)
+[![Dijagram aktivnosti - upravljanje ulogama](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Upravljanje%20ulogama%20-%20Activity%20diagram.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Upravljanje%20ulogama%20-%20Activity%20diagram.jpg)
 
 *Slika 15. Dijagram aktivnosti – upravljanje ulogama*
 
@@ -366,9 +366,9 @@ Kao što spomenuli proces upravljanja ulogama sastoji se od dva podprocesa, *dod
 
 
 ##### Podatkovni tok
-U procesu upravljanja ulogama, odnosno dodavanja poduzeća koriste se tablice *Poduzeca* u kojoj su sadržani svi potrebni podaci za unos novog poduzeća. Superadministrator unutar forme za dodavanje poduzeća unosi OIB i naziv poduzeća te ime i prezime poslovođe poduzeća. Podaci se šalju u bazi radi kontrole postojanja te se finalno upisuju. U drugom, povezanom, procesu dodavanja administratora koriste se još tablice *Korisnici*, *Gradovi*, *Vrste_korisnika* i *Odjeli* kako bi se uspješno mogao unijeti novi korisnik, kao što je opisano u poglavlju  [4.1.2. Administracija korisnika]( https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/wiki/Software-Design-Specification#412-Administracija-korisnika-zan-zlender). Razmjena podataka unutar potrebnog dijela sustava prikazan je sljedećim dijagramom toka podataka.
+U procesu upravljanja ulogama, odnosno dodavanja poduzeća koriste se tablice *Poduzeca* u kojoj su sadržani svi potrebni podaci za unos novog poduzeća. Superadministrator unutar forme za dodavanje poduzeća unosi OIB i naziv poduzeća te ime i prezime poslovođe poduzeća. Podaci se šalju u bazi radi kontrole postojanja te se finalno upisuju. U drugom, povezanom, procesu dodavanja administratora koriste se još tablice *Korisnici*, *Gradovi*, *Vrste_korisnika* i *Odjeli* kako bi se uspješno mogao unijeti novi korisnik, kao što je opisano u poglavlju  [4.1.2. Administracija korisnika]( https://github.com/zanzlender/honingion-desktop-app/wiki/Software-Design-Specification#412-Administracija-korisnika-zan-zlender). Razmjena podataka unutar potrebnog dijela sustava prikazan je sljedećim dijagramom toka podataka.
 
-[![Dijagram tokova podataka - upravljanje ulogama](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Upravljanje%20ulogama%20-%20Dijagram%20toka%20podataka.png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Upravljanje%20ulogama%20-%20Dijagram%20toka%20podataka.png)
+[![Dijagram tokova podataka - upravljanje ulogama](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Upravljanje%20ulogama%20-%20Dijagram%20toka%20podataka.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Upravljanje%20ulogama%20-%20Dijagram%20toka%20podataka.png)
 
 *Slika 16. Dijagram tokova podataka – upravljanje ulogama*
 
@@ -381,25 +381,25 @@ Funkcionalnost rasporeda smjena sastoji se od unosa smjena, unosa rasporeda i pr
 
 Skicu programskog oblika ove funkcionalnosti prikazan je dijagramom klasa na slici 17. 
 
-[![Dijagram klasa - raspored smjena](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/939f8b5cdba71ae2ed5f3a2a2fa809b9bc959258/Documentation/DijagramKlasaRasporedSmjena.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/939f8b5cdba71ae2ed5f3a2a2fa809b9bc959258/Documentation/DijagramKlasaRasporedSmjena.jpg)
+[![Dijagram klasa - raspored smjena](https://github.com/zanzlender/honingion-desktop-app/blob/939f8b5cdba71ae2ed5f3a2a2fa809b9bc959258/Documentation/DijagramKlasaRasporedSmjena.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/939f8b5cdba71ae2ed5f3a2a2fa809b9bc959258/Documentation/DijagramKlasaRasporedSmjena.jpg)
 
 *Slika 17. Dijagram klasa – raspored smjena*
 
 Na sljedećem dijagramu na slici 18. prikazan je tok podataka unutar funkcionalnosti rasporeda smjena. 
 
-[![Dijagram toka podataka - raspored smjena](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DTP_RasporedSmjena.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DTP_RasporedSmjena.jpg)
+[![Dijagram toka podataka - raspored smjena](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DTP_RasporedSmjena.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DTP_RasporedSmjena.jpg)
 
 *Slika 18. Dijagram toka podataka – raspored smjena*
 
 Na dijagramu slučajeva korištenja na slici 19. možemo vidjeti što je dozvoljeno zaposleniku, a što voditelju odjela. 
 
-[![Dijagram slučajeva korištenja - raspored smjena](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/UseCase_RasporedSmjena.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/UseCase_RasporedSmjena.jpg)
+[![Dijagram slučajeva korištenja - raspored smjena](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/UseCase_RasporedSmjena.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/UseCase_RasporedSmjena.jpg)
 
 *Slika 19. Dijagram slučajeva korištenja – raspored smjena*
 
 Na sljedećem dijagramu možemo vidjeti tok procesa dodavanja rasporeda smjena od strane voditelja smjene. 
 
-[![Dijagram slučajeva korištenja - raspored smjena](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DijagramSlijeda_RasporedSmjena.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DijagramSlijeda_RasporedSmjena.jpg)
+[![Dijagram slučajeva korištenja - raspored smjena](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DijagramSlijeda_RasporedSmjena.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DijagramSlijeda_RasporedSmjena.jpg)
 
 *Slika 20. Dijagram slijeda – raspored smjena*
 
@@ -413,13 +413,13 @@ Administratori imaju mogućnosti kao i voditelji, samo iz razloga što si oni mo
 
 Kako je to programski zamišljeno može se vidjeti u Dijagramu klasa, na slici 21.
 
-[![Dijagram klasa za godišnji domor](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Class%20-%20Slobodni%20dani.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Class%20-%20Slobodni%20dani.jpg)
+[![Dijagram klasa za godišnji domor](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Class%20-%20Slobodni%20dani.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Class%20-%20Slobodni%20dani.jpg)
 
 *Slika 21. Dijagram klasa – godišnji odmori*
 
 Kako bi se lakše predočilo koje mogućnosti ima koji korisnik možemo vidjeti na Use Case dijagramu, na slici 22.
 
-[![Use Case dijagram za godišnji odmor](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Use%20case%20-%20Godi%C5%A1nji%20odmor.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Use%20case%20-%20Godi%C5%A1nji%20odmor.jpg)
+[![Use Case dijagram za godišnji odmor](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Use%20case%20-%20Godi%C5%A1nji%20odmor.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Use%20case%20-%20Godi%C5%A1nji%20odmor.jpg)
 
 *Slika 22. Dijagram slučajeva korištenja – godišnji odmori*
 
@@ -427,25 +427,25 @@ Slučajevi korištenja prikazani su u dijagramima slijeda.
 
 Dijagram slijeda za voditelja: 
 
-[![Dijagram slijeda za godišnji domor (voditelj)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Slijed%20-%20Godi%C5%A1nji%20odmor%20-%20voditelj.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Slijed%20-%20Godi%C5%A1nji%20odmor%20-%20voditelj.jpg)
+[![Dijagram slijeda za godišnji domor (voditelj)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slijed%20-%20Godi%C5%A1nji%20odmor%20-%20voditelj.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slijed%20-%20Godi%C5%A1nji%20odmor%20-%20voditelj.jpg)
 
 *Slika 23. Dijagram slijeda – godišnji odmori (voditelj)*
 
 Dijagram slijeda za zaposlenika: 
 
-[![Dijagram slijeda za godišnji odmor (zapsolenik)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Slijed%20-%20Godi%C5%A1nji%20odmor.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Slijed%20-%20Godi%C5%A1nji%20odmor.jpg)
+[![Dijagram slijeda za godišnji odmor (zapsolenik)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slijed%20-%20Godi%C5%A1nji%20odmor.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Slijed%20-%20Godi%C5%A1nji%20odmor.jpg)
 
 *Slika 24. Dijagram slijeda – godišnji odmori (zaposlenik)*
 
 Prikaz dijagrama toka podataka za voditelja i administratora: 
 
-[![Dijagram toka podataka - voditelj](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DFD%20-%20Godi%C5%A1njiOdmor%20(voditelj%2Cadmin).png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DFD%20-%20Godi%C5%A1njiOdmor%20(voditelj%2Cadmin).png)
+[![Dijagram toka podataka - voditelj](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DFD%20-%20Godi%C5%A1njiOdmor%20(voditelj%2Cadmin).png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DFD%20-%20Godi%C5%A1njiOdmor%20(voditelj%2Cadmin).png)
 
 *Slika 25. Dijagram toka podataka – godišnji odmori (voditelj i administrator)*
 
 Prikaz dijagrama toka podataka za zaposlenika: 
 
-[![Dijagrm toka podataka - zaposlenik](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DFD%20-%20Godi%C5%A1njiOdmor.png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DFD%20-%20Godi%C5%A1njiOdmor.png)
+[![Dijagrm toka podataka - zaposlenik](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DFD%20-%20Godi%C5%A1njiOdmor.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DFD%20-%20Godi%C5%A1njiOdmor.png)
 
 *Slika 26. Dijagram toka podataka – godišnji odmori (zaposlenik)*
 
@@ -453,31 +453,31 @@ Prikaz dijagrama toka podataka za zaposlenika:
 
 Funkcionalnost statističke obrada za unaprjeđenje poslovanja je zamišljeno kao forma koja omogućuje administratoru uvid u statistiku proizvodnje i prodaje, te omogućuje ispis izvještaja u obliku PDF dokumenta. Prema Use Case Dijagramu - Statistika omogućujemo pregled statistike samo korisniku s ulogom administratora.
 
-[![Use Case Diagram - Statistika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Use%20Case%20Diagram%20-%20Statistika.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Use%20Case%20Diagram%20-%20Statistika.jpg)
+[![Use Case Diagram - Statistika](https://github.com/zanzlender/honingion-desktop-app/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Use%20Case%20Diagram%20-%20Statistika.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Use%20Case%20Diagram%20-%20Statistika.jpg)
 
 *Slika 27. Use Case Diagram - Statistika
 
 Glavna forma za unos uzima unesene podatke o odabranom periodu vremena prikaza statistike. Dll datoteka sadrži metodu za obradu tih podataka. Ona prema unesenima datumima računa period vremena i na tom periodu dohvaća sve narudžbe i zapisnike skladišta. Dll datoteka također sadrži metodu za obradu tih podataka i dobivanja rezultata takve obrade. Primarno fokusirali smo funkcionalnost na obradu zaprimljenih narudžbi i obavljenih narudžbi, odnosno naša metoda vraća postotak, omjer naručenih i izdanih proizvoda. Struktura klasa i dll datoteke najbolje je prikazana u dijagramu klasa - Statistika.
 
-[![Dijagram klasa - Statistika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20klasa%20-%20Statistika.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20klasa%20-%20Statistika.jpg)
+[![Dijagram klasa - Statistika](https://github.com/zanzlender/honingion-desktop-app/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20klasa%20-%20Statistika.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20klasa%20-%20Statistika.jpg)
 
 *Slika 28. Dijagram klasa - Statistika*
 
 Glavno sučelje zamišljeno je kao podijeljeno sučelje koje uključuje unos perioda vremena preko dva text boxa (DatumOd i DatumDo) i dio forme određen za prikaz rezultata obrade i svih grafičkih prikaza rezultata. Na primjeru prikaza rezultata formira se i izvještaj spreman za ispis u PDF obliku. Same aktivnosti korisnika i operacije koje te aktivnosti povlače najbolje prikazuje dijagram aktivnosti - Statistika.
 
-[![Dijagram aktivnosti - Statistika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20aktivnosti%20-%20Statistika.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20aktivnosti%20-%20Statistika.jpg)
+[![Dijagram aktivnosti - Statistika](https://github.com/zanzlender/honingion-desktop-app/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20aktivnosti%20-%20Statistika.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20aktivnosti%20-%20Statistika.jpg)
 
 *Slika 29. Dijagram aktivnosti - Statistika*
 
 Na početku prikaza statistike, naša forma automatski povlači prikaz statistike za trenutni dan. Slučajevi do kojih je moguće dolaziti, rad sa bazom podataka i dll datotekom striktno prikazuje kreirani dijagram slijeda - Statistika.
 
-[![Dijagram slijeda - Statistika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20slijeda%20-%20Statistika.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20slijeda%20-%20Statistika.jpg)
+[![Dijagram slijeda - Statistika](https://github.com/zanzlender/honingion-desktop-app/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20slijeda%20-%20Statistika.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/f57d1694b86dd2cd41481c8010379914b181e2b4/Documentation/Dijagram%20slijeda%20-%20Statistika.jpg)
 
 *Slika 30. Dijagram slijeda - Statistika*
 
 Na kraju potrebno je i predočiti neki oblik sheme prikaza prototipa prikaza statistike, za lakše shvaćanje i kasniju implementaciju funkcionalnosti kao što je ova. Naravno, ovo nije finalna shema izgleda, moguće su promjene u kasnijim fazama projekta. Prikaz dizajna i izgleda prikazuje prikaz izgleda - Statistika.
 
-[![Prikaz izgleda - Statistika](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/fe913e2c7328a81925093629c9b4b5fc052cee7a/Documentation/Prikaz%20izgleda%20-%20Statistika.png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/fe913e2c7328a81925093629c9b4b5fc052cee7a/Documentation/Prikaz%20izgleda%20-%20Statistika.png)
+[![Prikaz izgleda - Statistika](https://github.com/zanzlender/honingion-desktop-app/blob/fe913e2c7328a81925093629c9b4b5fc052cee7a/Documentation/Prikaz%20izgleda%20-%20Statistika.png)](https://github.com/zanzlender/honingion-desktop-app/blob/fe913e2c7328a81925093629c9b4b5fc052cee7a/Documentation/Prikaz%20izgleda%20-%20Statistika.png)
 
 *Slika 31. Prikaz izgleda - Statistika*
 
@@ -489,25 +489,25 @@ Voditelji bi, kao što je i rečeno, imali mogućnost dodavanja naručenih mater
 
 Kako je to programski zamišljeno može se vidjeti u Dijagramu klasa. 
 
-[![Dijagram klasa za skladište](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Class%20-%20StanjeSkladi%C5%A1ta.jpg)](hhttps://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Class%20-%20StanjeSkladi%C5%A1ta.jpg)
+[![Dijagram klasa za skladište](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Class%20-%20StanjeSkladi%C5%A1ta.jpg)](hhttps://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Class%20-%20StanjeSkladi%C5%A1ta.jpg)
 
 *Slika 32. Dijagram klasa - Skladište*
 
 Kako bi se lakše predočilo koje mogućnosti ima koji korisnik možemo vidjeti na Use Case dijagramu, na slici 33.
 
-[![Use Case za skladište](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Use%20case%20-%20StanjeSkladi%C5%A1ta.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Use%20case%20-%20StanjeSkladi%C5%A1ta.jpg)
+[![Use Case za skladište](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Use%20case%20-%20StanjeSkladi%C5%A1ta.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Use%20case%20-%20StanjeSkladi%C5%A1ta.jpg)
 
 *Slika 33. Dijagram slučajeva korištenja - Skladište*
 
 Dijagram toka podataka za zaposlenike: 
 
-[![Dijagram toka podataka za skladište - zaposlenik](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DFD%20-%20Skladi%C5%A1te%20(zaposlenik).png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DFD%20-%20Skladi%C5%A1te%20(zaposlenik).png)
+[![Dijagram toka podataka za skladište - zaposlenik](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DFD%20-%20Skladi%C5%A1te%20(zaposlenik).png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DFD%20-%20Skladi%C5%A1te%20(zaposlenik).png)
 
 *Slika 34. Dijagram toka podataka - Skladište (zaposlenik)*
 
 Dijagram toka podataka za zaposlenike: 
 
-[![Dijagram toka podtaka skladišta - voditelj](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DFD%20-%20skladi%C5%A1te%20(voditelj).png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DFD%20-%20skladi%C5%A1te%20(voditelj).png)
+[![Dijagram toka podtaka skladišta - voditelj](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DFD%20-%20skladi%C5%A1te%20(voditelj).png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DFD%20-%20skladi%C5%A1te%20(voditelj).png)
 
 *Slika 35. Dijagram toka podataka - Skladište (voditelj)*
 
@@ -515,37 +515,37 @@ Dijagram toka podataka za zaposlenike:
 #### 4.1.8. Generalne obavijesti i novosti (Luka Kemenović)
 Sučelje za prikaz generalnih obavijesti i novosti se otvara s prijavljivanjem u sustav. Prema vrsti korisnika otvara se jedno od dvaju mogućih sučelja. Za zaposlenike se onemogućuje dodavanje nove obavijesti, ali zaposlenici mogu komentirati svaku obavijest. Administratoru i voditelju odjela otvara se posebno sučelje sa svim mogućnostima kao i zaposleniku, samo što je njima omogućeno dodavanje i uređivanje liste obavijesti. Svaka obavijest sadrži svoj naslov, sadržaj, datum i vrijeme objavljivanja, autora obavijesti i svoju listu komentara. Međutim, komentari sadrže samo autora, sadržaj i svoj datum i vrijeme objavljivanja. Svaki entitet obilježen je svojim id brojem, gdje svaki komentar ima vanjski ključ na _id_ iz entiteta _Obavijest_, na taj način znamo koji komentar pripada kojoj obavijesti. Za najbolje razumijevanje organizacije i strukture obavijesti i komentara kreiran je dijagram klasa - Obavijesti i novosti.
 
-[![Dijagram klasa - Obavijesti i novosti](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Dijagram%20klasa%20-%20Obavijesti%20i%20novosti.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Dijagram%20klasa%20-%20Obavijesti%20i%20novosti.jpg)
+[![Dijagram klasa - Obavijesti i novosti](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Dijagram%20klasa%20-%20Obavijesti%20i%20novosti.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Dijagram%20klasa%20-%20Obavijesti%20i%20novosti.jpg)
 
 Slika 36. Dijagram klasa - Obavijesti i novosti
 
 U slučaju uloge zaposlenika, korisniku se na početku prikazuju sve njemu vidljive obavijesti. Nakon prikaza obavijesti korisnik može selektirati pojedinu obavijest, gdje mu se po odabiru otvara lista svih komentara za odabranu obavijest. Nakon selektiranja obavijesti korisnik u text box može unijeti novi komentar za odabranu obavijest te pritiskom na gumb "Objavi" komentar se dodaje u listu komentara. Da bi se aktivnosti bolje razumijele i samo zapisivanje u bazu podataka približilo, kreiran je dijagram aktivnosti - Obavijesti i novosti.
 
-[![Dijagram aktivnosti - Prikaz obavijesti i dodavanje komentara](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20aktivnosti%20-%20Prikaz%20obavijesti%20i%20dodavanje%20komentara.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20aktivnosti%20-%20Prikaz%20obavijesti%20i%20dodavanje%20komentara.jpg)
+[![Dijagram aktivnosti - Prikaz obavijesti i dodavanje komentara](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20aktivnosti%20-%20Prikaz%20obavijesti%20i%20dodavanje%20komentara.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20aktivnosti%20-%20Prikaz%20obavijesti%20i%20dodavanje%20komentara.jpg)
 
 Slika 37. Dijagram aktivnosti - Prikaz obavijesti i dodavanje komentara
 
 Administrator ili voditelj odjela imaju sve mogućnosti aktivnosti kao i zaposlenik. Međutim, njima je dozvoljeno dodavanje, uređivanje i brisanje obavijesti. Korisnik pritiskom gumba "Nova obavijest" otvara novu formu _DodajObavijestForm_, te u njoj unosi podatke za novu obavijest. Isto tako, selektiranjem određene obavijesti, uz prikaz komentara, administrator ili voditelj odjela ima mogućnost gumba "Uredi" i "Ukloni". Za shvaćanje mogućnosti "Objavi/Uredi/Ukloni" kreiran je dijagram aktivnosti - Obavijesti i novosti, koji specifično pojašnjava navedenu situaciju.
 
-[![Dijagram aktivnosti - Dodavanje obavijesti](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20aktivnosti%20-%20Dodavanje%20obavijesti.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20aktivnosti%20-%20Dodavanje%20obavijesti.jpg)
+[![Dijagram aktivnosti - Dodavanje obavijesti](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20aktivnosti%20-%20Dodavanje%20obavijesti.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20aktivnosti%20-%20Dodavanje%20obavijesti.jpg)
 
 Slika 38. Dijagram aktivnosti - Dodavanje obavijesti
 
 Kako korisnik u ulozi zaposlenika može imati prikazanu samo jednu formu _NovostiObavijestiForm_, sljedeći dijagram slijeda - Obavijesti i novosti, pokazuje interakciju (slučajeve korištenja) forme sa korisnikom.
 
-[![Dijagram slijeda - Obavijesti i novosti](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20slijeda%20-%20Obavijesti%20i%20novosti.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20slijeda%20-%20Obavijesti%20i%20novosti.jpg)
+[![Dijagram slijeda - Obavijesti i novosti](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20slijeda%20-%20Obavijesti%20i%20novosti.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20slijeda%20-%20Obavijesti%20i%20novosti.jpg)
 
 Slika 39. Dijagram slijeda - Obavijesti i novosti
 
 Administrator i voditelji odjela jedini imaju uvid u formu _DodajObavijestForm_, preko nje možemo doći do mogućnosti dodavanja i uređivanja obavijesti. Uređivanje funkcionira na način da se otvara forma s već popunjenim podacima o obavijesti, te nakon ispravka korisnik je dužan spremiti promjene. Međutim, brisanje obavijesti je osmišljeno kao posebni gumb "Ukloni" na samoj obavijesti i nema potrebe otvarati novu formu _DodajObavijestForm_. Svi detalji ovakve mogućnosti opisani su u dijagramu slijeda - Dodavanje/uređivanje/brisanje obavijesti.
 
-[![Dijagram slijeda - Dodavanje_uređivanje_brisanje obavijesti](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20slijeda%20-%20Dodavanje_ure%C4%91ivanje_brisanje%20obavijesti.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20slijeda%20-%20Dodavanje_ure%C4%91ivanje_brisanje%20obavijesti.jpg)
+[![Dijagram slijeda - Dodavanje_uređivanje_brisanje obavijesti](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20slijeda%20-%20Dodavanje_ure%C4%91ivanje_brisanje%20obavijesti.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Dijagram%20slijeda%20-%20Dodavanje_ure%C4%91ivanje_brisanje%20obavijesti.jpg)
 
 Slika 40. Dijagram slijeda - Dodavanje/uređivanje/brisanje obavijesti
 
 Na kraju potrebno je još definirati sama ograničenja funkcionalnosti. Na Use Case dijagramu - Obavijesti i komentari možemo vidjeti prikaz ograničenja unutar unosa obavijesti i komentara.
 
-[![Use Case Diagram - Obavijesti i komentari](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Use%20Case%20Diagram%20-%20Obavijesti%20i%20komentari.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Use%20Case%20Diagram%20-%20Obavijesti%20i%20komentari.jpg)
+[![Use Case Diagram - Obavijesti i komentari](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Use%20Case%20Diagram%20-%20Obavijesti%20i%20komentari.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/3785903542be5ef528874d64861596293da6eb77/Documentation/Use%20Case%20Diagram%20-%20Obavijesti%20i%20komentari.jpg)
 
 Slika 41. Use Case dijagram - Obavijesti i komentari
 
@@ -556,31 +556,31 @@ Funkcionalnost prodaje je podatkovno opsežnija funkcionalnost koja objedinjuje 
 
 Na sljedećem dijagramu klasa prikazana je kompletna funkcionalnost Prodaja te sve njezine klase. 
 
-[![Dijagram klasa - Prodaja](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DijagramKlasa_Prodaja.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DijagramKlasa_Prodaja.jpg)
+[![Dijagram klasa - Prodaja](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DijagramKlasa_Prodaja.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DijagramKlasa_Prodaja.jpg)
 
 *Slika 42. Dijagram klasa - Prodaja*
 
 Na sljedećem dijagramu prikazan je dijagram toka podataka kod kreiranja narudžbe. 
 
-[![Dijagram toka podataka - narudzba](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DTP_Narudzba.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DTP_Narudzba.jpg)
+[![Dijagram toka podataka - narudzba](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DTP_Narudzba.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DTP_Narudzba.jpg)
 
 *Slika 43. Dijagram toka podataka - Narudžba*
 
 Na sljedećoj slici prikazan je dijagram slijeda kod kreiranja narudžbe.
 
-[![Dijagram slijeda - narudzba](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DijagramSlijeda_Narudzba.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DijagramSlijeda_Narudzba.jpg)
+[![Dijagram slijeda - narudzba](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DijagramSlijeda_Narudzba.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DijagramSlijeda_Narudzba.jpg)
 
 *Slika 44. Dijagram slijeda - Narudžba* 
 
 Na sljedećoj slici prikazan je dijagram toka podataka kod kreiranja ponude. 
 
-[![Dijagram toka podataka - ponuda](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DTP_Ponuda.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DTP_Ponuda.jpg)
+[![Dijagram toka podataka - ponuda](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DTP_Ponuda.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DTP_Ponuda.jpg)
 
 *Slika 45. Dijagram toka podataka - ponuda* 
 
 Na sljedećoj slici prikazan je dijagram slijeda kod kreiranja radnog naloga. 
 
-[![Dijagram slijeda - radni nalog](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DijagramSlijeda_RadniNalog.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/DijagramSlijeda_RadniNalog.jpg)
+[![Dijagram slijeda - radni nalog](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DijagramSlijeda_RadniNalog.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/DijagramSlijeda_RadniNalog.jpg)
 
 *Slika 46. Dijagram slijeda - radni nalog* 
 
@@ -591,7 +591,7 @@ Na sljedećoj slici prikazan je dijagram slijeda kod kreiranja radnog naloga.
 - skalabilnost
 
 ## 5. Podešavanje razvojne okoline
-Nakon preuzimanja programa, ne bi trebalo biti potrebno ništa dodatno podešavati. Aplikaciju bi trebalo biti moguće pokrenuti u *debug* modu te testirati sa podacima opisanim u poglavlju [6.3 Testni podaci](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/wiki/Software-Design-Specification#63-Testni-podaci). 
+Nakon preuzimanja programa, ne bi trebalo biti potrebno ništa dodatno podešavati. Aplikaciju bi trebalo biti moguće pokrenuti u *debug* modu te testirati sa podacima opisanim u poglavlju [6.3 Testni podaci](https://github.com/zanzlender/honingion-desktop-app/wiki/Software-Design-Specification#63-Testni-podaci). 
 <br/>
 
 U suprotnom slučaju potrebno je instalirati sljedeće NuGet pakete:
