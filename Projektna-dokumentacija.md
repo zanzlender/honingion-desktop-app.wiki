@@ -63,7 +63,7 @@ Spomenute uloge sa temeljnim funkcionalnostima prikazane su dijagramom slučajev
 U ovome poglavlju biti će opisani ulazni i izlazni skupovi podataka, koji predstavljaju podatke koje sustav razmjenjuje s okolinom preko sučelja, te ERA model podataka sustava. U sljedećem poglavlju biti će detaljno objašnjeni ulazno-izlazni tokovi podataka ovisno o funkcionalnostima kojima pripadaju.
 <br/>
 
-[![ERA](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/ERA.jpg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/ERA.jpg)
+[![ERA](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/ERA.jpg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/ERA.jpg)
 
 *Slika 2. ERA model aplikacije Honingion*
 <br/>
@@ -713,12 +713,12 @@ Korišten font:
 
 <br/>
 
-[![Login forma](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Login%20forma.png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Login%20forma.png)
+[![Login forma](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Login%20forma.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Login%20forma.png)
 
 *Slika 3. Forma za prijavu*
 
 <br/>
 
-[![Home forma](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Home%20forma%20-%20frame.png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Home%20forma%20-%20frame.png)
+[![Home forma](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Home%20forma%20-%20frame.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Home%20forma%20-%20frame.png)
 
 *Slika 4. Početna forma*
