@@ -54,7 +54,7 @@ Na ovome projektu primijenili smo slijedni pristup podijeljen u 5 faza. Uz prać
 
 Definirali smo 5 općih faza projekta :
 
-![Gantogram](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/f270fde2c45f321e2012acaa7b2d53185d9d218a/Documentation/Waterfall%20-%20struktura.jpg)
+![Gantogram](https://github.com/zanzlender/honingion-desktop-app/blob/f270fde2c45f321e2012acaa7b2d53185d9d218a/Documentation/Waterfall%20-%20struktura.jpg)
 
 Slika 1. Waterfall - struktura
 
@@ -69,17 +69,17 @@ Redni broj faze | Naziv | Kratki opis
 
 Sve aktivnosti i njihovu podjelu najbolje je prikazati kroz projektni gantogram : 
 
-[![Gantogram](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/image.jpeg)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/image.jpeg)
+[![Gantogram](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/image.jpeg)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/image.jpeg)
 
 Slika 2. Gantogram
 
 ## Troškovnik 
 
-[![Troškovnik](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Tro%C5%A1kovnik.png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Tro%C5%A1kovnik.png)
+[![Troškovnik](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Tro%C5%A1kovnik.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Tro%C5%A1kovnik.png)
 
 Slika 3. Troškovnik
 
-[![Troškovnik po osobi](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/tro%C5%A1kovnik%20-%20po%20osobi.png)](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/tro%C5%A1kovnik%20-%20po%20osobi.png)
+[![Troškovnik po osobi](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/tro%C5%A1kovnik%20-%20po%20osobi.png)](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/tro%C5%A1kovnik%20-%20po%20osobi.png)
 
 Slika 4. Troškovi po osobi
 
@@ -102,7 +102,7 @@ Neto cijena (PDV=25%): 84.537,50kn
 ***
 
 ## Ponuda
-Ponudu izrađenu prema definiranim zahtjevima dostupna je na sljedećoj poveznici: [Ponuda 145/21](https://github.com/foivz/pi21-hpotocki-ikozmac-lkemenovi-zzlender/blob/master/Documentation/Ponuda%20145.21.pdf)
+Ponudu izrađenu prema definiranim zahtjevima dostupna je na sljedećoj poveznici: [Ponuda 145/21](https://github.com/zanzlender/honingion-desktop-app/blob/main/Documentation/Ponuda%20145.21.pdf)
 
 ***
 
